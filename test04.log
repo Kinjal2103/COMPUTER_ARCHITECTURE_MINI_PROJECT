@@ -1,0 +1,1325 @@
+Assembly successful with 0 warning(s).
+Object: test04.o
+Listing: test04.lst
+Log: test04.log
+PC=0000  ldc      4096   A=     0  B=     0  SP=     0
+PC=0001  a2sp        0   A=  4096  B=     0  SP=     0
+PC=0002  adj        -1   A=     0  B=     0  SP=  4096
+PC=0003  ldc        75   A=     0  B=     0  SP=  4095
+PC=0004  stl         0   A=    75  B=     0  SP=  4095
+   store memory[4095] = 75
+   memory window M[4092]=0, M[4093]=0, M[4094]=0, M[4095]=75, M[4096]=0, M[4097]=0, M[4098]=0
+PC=0005  ldc        74   A=     0  B=     0  SP=  4095
+PC=0006  ldnl        0   A=    74  B=     0  SP=  4095
+   load memory[74]
+   memory window M[71]=258, M[72]=778, M[73]=14, M[74]=4, M[75]=0, M[76]=0, M[77]=0
+PC=0007  call        2   A=     4  B=     0  SP=  4095
+PC=0010  adj        -3   A=     8  B=     4  SP=  4095
+PC=0011  stl         1   A=     8  B=     4  SP=  4092
+   store memory[4093] = 8
+   memory window M[4090]=0, M[4091]=0, M[4092]=0, M[4093]=8, M[4094]=0, M[4095]=75, M[4096]=0
+PC=0012  stl         2   A=     4  B=     4  SP=  4092
+   store memory[4094] = 4
+   memory window M[4091]=0, M[4092]=0, M[4093]=8, M[4094]=4, M[4095]=75, M[4096]=0, M[4097]=0
+PC=0013  ldc         0   A=     4  B=     4  SP=  4092
+PC=0014  stl         0   A=     0  B=     4  SP=  4092
+   store memory[4092] = 0
+   memory window M[4089]=0, M[4090]=0, M[4091]=0, M[4092]=0, M[4093]=8, M[4094]=4, M[4095]=75
+PC=0015  adj        -1   A=     4  B=     4  SP=  4092
+PC=0016  ldl         3   A=     4  B=     4  SP=  4091
+   load memory[4094]
+   memory window M[4091]=0, M[4092]=0, M[4093]=8, M[4094]=4, M[4095]=75, M[4096]=0, M[4097]=0
+PC=0017  stl         0   A=     4  B=     4  SP=  4091
+   store memory[4091] = 4
+   memory window M[4088]=0, M[4089]=0, M[4090]=0, M[4091]=4, M[4092]=0, M[4093]=8, M[4094]=4
+PC=0018  ldl         1   A=     4  B=     4  SP=  4091
+   load memory[4092]
+   memory window M[4089]=0, M[4090]=0, M[4091]=4, M[4092]=0, M[4093]=8, M[4094]=4, M[4095]=75
+PC=0019  call       16   A=     0  B=     4  SP=  4091
+PC=0036  adj        -3   A=    20  B=     0  SP=  4091
+PC=0037  stl         1   A=    20  B=     0  SP=  4088
+   store memory[4089] = 20
+   memory window M[4086]=0, M[4087]=0, M[4088]=0, M[4089]=20, M[4090]=0, M[4091]=4, M[4092]=0
+PC=0038  stl         2   A=     0  B=     0  SP=  4088
+   store memory[4090] = 0
+   memory window M[4087]=0, M[4088]=0, M[4089]=20, M[4090]=0, M[4091]=4, M[4092]=0, M[4093]=8
+PC=0039  ldc         1   A=     0  B=     0  SP=  4088
+PC=0040  shl         0   A=     1  B=     0  SP=  4088
+PC=0041  ldl         3   A=     0  B=     0  SP=  4088
+   load memory[4091]
+   memory window M[4088]=0, M[4089]=20, M[4090]=0, M[4091]=4, M[4092]=0, M[4093]=8, M[4094]=4
+PC=0042  sub         0   A=     4  B=     0  SP=  4088
+PC=0043  brlz        4   A=    -4  B=     0  SP=  4088
+PC=0048  ldl         2   A=    -4  B=     0  SP=  4088
+   load memory[4090]
+   memory window M[4087]=0, M[4088]=0, M[4089]=20, M[4090]=0, M[4091]=4, M[4092]=0, M[4093]=8
+PC=0049  brz        20   A=     0  B=    -4  SP=  4088
+PC=0070  ldc         1   A=     0  B=    -4  SP=  4088
+PC=0071  ldl         1   A=     1  B=     0  SP=  4088
+   load memory[4089]
+   memory window M[4086]=0, M[4087]=0, M[4088]=0, M[4089]=20, M[4090]=0, M[4091]=4, M[4092]=0
+PC=0072  adj         3   A=    20  B=     1  SP=  4088
+PC=0073  return      0   A=    20  B=     1  SP=  4091
+PC=0020  adj         1   A=     1  B=     1  SP=  4091
+PC=0021  ldl         3   A=     1  B=     1  SP=  4092
+   load memory[4095]
+   memory window M[4092]=0, M[4093]=8, M[4094]=4, M[4095]=75, M[4096]=0, M[4097]=0, M[4098]=0
+PC=0022  stnl        0   A=    75  B=     1  SP=  4092
+WRITE MEM[75] = 1
+   memory window M[72]=778, M[73]=14, M[74]=4, M[75]=1, M[76]=0, M[77]=0, M[78]=0
+PC=0023  ldl         3   A=    75  B=     1  SP=  4092
+   load memory[4095]
+   memory window M[4092]=0, M[4093]=8, M[4094]=4, M[4095]=75, M[4096]=0, M[4097]=0, M[4098]=0
+PC=0024  adc         1   A=    75  B=    75  SP=  4092
+PC=0025  stl         3   A=    76  B=    75  SP=  4092
+   store memory[4095] = 76
+   memory window M[4092]=0, M[4093]=8, M[4094]=4, M[4095]=76, M[4096]=0, M[4097]=0, M[4098]=0
+PC=0026  ldl         0   A=    75  B=    75  SP=  4092
+   load memory[4092]
+   memory window M[4089]=20, M[4090]=0, M[4091]=4, M[4092]=0, M[4093]=8, M[4094]=4, M[4095]=76
+PC=0027  adc         1   A=     0  B=    75  SP=  4092
+PC=0028  stl         0   A=     1  B=    75  SP=  4092
+   store memory[4092] = 1
+   memory window M[4089]=20, M[4090]=0, M[4091]=4, M[4092]=1, M[4093]=8, M[4094]=4, M[4095]=76
+PC=0029  ldl         0   A=    75  B=    75  SP=  4092
+   load memory[4092]
+   memory window M[4089]=20, M[4090]=0, M[4091]=4, M[4092]=1, M[4093]=8, M[4094]=4, M[4095]=76
+PC=0030  ldl         2   A=     1  B=    75  SP=  4092
+   load memory[4094]
+   memory window M[4091]=4, M[4092]=1, M[4093]=8, M[4094]=4, M[4095]=76, M[4096]=0, M[4097]=0
+PC=0031  sub         0   A=     4  B=     1  SP=  4092
+PC=0032  brlz      -18   A=    -3  B=     1  SP=  4092
+PC=0015  adj        -1   A=    -3  B=     1  SP=  4092
+PC=0016  ldl         3   A=    -3  B=     1  SP=  4091
+   load memory[4094]
+   memory window M[4091]=4, M[4092]=1, M[4093]=8, M[4094]=4, M[4095]=76, M[4096]=0, M[4097]=0
+PC=0017  stl         0   A=     4  B=    -3  SP=  4091
+   store memory[4091] = 4
+   memory window M[4088]=0, M[4089]=20, M[4090]=0, M[4091]=4, M[4092]=1, M[4093]=8, M[4094]=4
+PC=0018  ldl         1   A=    -3  B=    -3  SP=  4091
+   load memory[4092]
+   memory window M[4089]=20, M[4090]=0, M[4091]=4, M[4092]=1, M[4093]=8, M[4094]=4, M[4095]=76
+PC=0019  call       16   A=     1  B=    -3  SP=  4091
+PC=0036  adj        -3   A=    20  B=     1  SP=  4091
+PC=0037  stl         1   A=    20  B=     1  SP=  4088
+   store memory[4089] = 20
+   memory window M[4086]=0, M[4087]=0, M[4088]=0, M[4089]=20, M[4090]=0, M[4091]=4, M[4092]=1
+PC=0038  stl         2   A=     1  B=     1  SP=  4088
+   store memory[4090] = 1
+   memory window M[4087]=0, M[4088]=0, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=1, M[4093]=8
+PC=0039  ldc         1   A=     1  B=     1  SP=  4088
+PC=0040  shl         0   A=     1  B=     1  SP=  4088
+PC=0041  ldl         3   A=     2  B=     1  SP=  4088
+   load memory[4091]
+   memory window M[4088]=0, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=1, M[4093]=8, M[4094]=4
+PC=0042  sub         0   A=     4  B=     2  SP=  4088
+PC=0043  brlz        4   A=    -2  B=     2  SP=  4088
+PC=0048  ldl         2   A=    -2  B=     2  SP=  4088
+   load memory[4090]
+   memory window M[4087]=0, M[4088]=0, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=1, M[4093]=8
+PC=0049  brz        20   A=     1  B=    -2  SP=  4088
+PC=0050  ldl         3   A=     1  B=    -2  SP=  4088
+   load memory[4091]
+   memory window M[4088]=0, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=1, M[4093]=8, M[4094]=4
+PC=0051  adc        -1   A=     4  B=     1  SP=  4088
+PC=0052  stl         0   A=     3  B=     1  SP=  4088
+   store memory[4088] = 3
+   memory window M[4085]=0, M[4086]=0, M[4087]=0, M[4088]=3, M[4089]=20, M[4090]=1, M[4091]=4
+PC=0053  adj        -1   A=     1  B=     1  SP=  4088
+PC=0054  ldl         1   A=     1  B=     1  SP=  4087
+   load memory[4088]
+   memory window M[4085]=0, M[4086]=0, M[4087]=0, M[4088]=3, M[4089]=20, M[4090]=1, M[4091]=4
+PC=0055  stl         0   A=     3  B=     1  SP=  4087
+   store memory[4087] = 3
+   memory window M[4084]=0, M[4085]=0, M[4086]=0, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=1
+PC=0056  ldl         3   A=     1  B=     1  SP=  4087
+   load memory[4090]
+   memory window M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=1, M[4093]=8
+PC=0057  adc        -1   A=     1  B=     1  SP=  4087
+PC=0058  call      -23   A=     0  B=     1  SP=  4087
+PC=0036  adj        -3   A=    59  B=     0  SP=  4087
+PC=0037  stl         1   A=    59  B=     0  SP=  4084
+   store memory[4085] = 59
+   memory window M[4082]=0, M[4083]=0, M[4084]=0, M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=3
+PC=0038  stl         2   A=     0  B=     0  SP=  4084
+   store memory[4086] = 0
+   memory window M[4083]=0, M[4084]=0, M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=3, M[4089]=20
+PC=0039  ldc         1   A=     0  B=     0  SP=  4084
+PC=0040  shl         0   A=     1  B=     0  SP=  4084
+PC=0041  ldl         3   A=     0  B=     0  SP=  4084
+   load memory[4087]
+   memory window M[4084]=0, M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=1
+PC=0042  sub         0   A=     3  B=     0  SP=  4084
+PC=0043  brlz        4   A=    -3  B=     0  SP=  4084
+PC=0048  ldl         2   A=    -3  B=     0  SP=  4084
+   load memory[4086]
+   memory window M[4083]=0, M[4084]=0, M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=3, M[4089]=20
+PC=0049  brz        20   A=     0  B=    -3  SP=  4084
+PC=0070  ldc         1   A=     0  B=    -3  SP=  4084
+PC=0071  ldl         1   A=     1  B=     0  SP=  4084
+   load memory[4085]
+   memory window M[4082]=0, M[4083]=0, M[4084]=0, M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=3
+PC=0072  adj         3   A=    59  B=     1  SP=  4084
+PC=0073  return      0   A=    59  B=     1  SP=  4087
+PC=0059  ldl         1   A=     1  B=     1  SP=  4087
+   load memory[4088]
+   memory window M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=1, M[4091]=4
+PC=0060  stl         0   A=     3  B=     1  SP=  4087
+   store memory[4087] = 3
+   memory window M[4084]=0, M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=1
+PC=0061  stl         1   A=     1  B=     1  SP=  4087
+   store memory[4088] = 1
+   memory window M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=1, M[4091]=4
+PC=0062  ldl         3   A=     1  B=     1  SP=  4087
+   load memory[4090]
+   memory window M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=1, M[4093]=8
+PC=0063  call      -28   A=     1  B=     1  SP=  4087
+PC=0036  adj        -3   A=    64  B=     1  SP=  4087
+PC=0037  stl         1   A=    64  B=     1  SP=  4084
+   store memory[4085] = 64
+   memory window M[4082]=0, M[4083]=0, M[4084]=0, M[4085]=64, M[4086]=0, M[4087]=3, M[4088]=1
+PC=0038  stl         2   A=     1  B=     1  SP=  4084
+   store memory[4086] = 1
+   memory window M[4083]=0, M[4084]=0, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20
+PC=0039  ldc         1   A=     1  B=     1  SP=  4084
+PC=0040  shl         0   A=     1  B=     1  SP=  4084
+PC=0041  ldl         3   A=     2  B=     1  SP=  4084
+   load memory[4087]
+   memory window M[4084]=0, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=1
+PC=0042  sub         0   A=     3  B=     2  SP=  4084
+PC=0043  brlz        4   A=    -1  B=     2  SP=  4084
+PC=0048  ldl         2   A=    -1  B=     2  SP=  4084
+   load memory[4086]
+   memory window M[4083]=0, M[4084]=0, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20
+PC=0049  brz        20   A=     1  B=    -1  SP=  4084
+PC=0050  ldl         3   A=     1  B=    -1  SP=  4084
+   load memory[4087]
+   memory window M[4084]=0, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=1
+PC=0051  adc        -1   A=     3  B=     1  SP=  4084
+PC=0052  stl         0   A=     2  B=     1  SP=  4084
+   store memory[4084] = 2
+   memory window M[4081]=0, M[4082]=0, M[4083]=0, M[4084]=2, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0053  adj        -1   A=     1  B=     1  SP=  4084
+PC=0054  ldl         1   A=     1  B=     1  SP=  4083
+   load memory[4084]
+   memory window M[4081]=0, M[4082]=0, M[4083]=0, M[4084]=2, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0055  stl         0   A=     2  B=     1  SP=  4083
+   store memory[4083] = 2
+   memory window M[4080]=0, M[4081]=0, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1
+PC=0056  ldl         3   A=     1  B=     1  SP=  4083
+   load memory[4086]
+   memory window M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20
+PC=0057  adc        -1   A=     1  B=     1  SP=  4083
+PC=0058  call      -23   A=     0  B=     1  SP=  4083
+PC=0036  adj        -3   A=    59  B=     0  SP=  4083
+PC=0037  stl         1   A=    59  B=     0  SP=  4080
+   store memory[4081] = 59
+   memory window M[4078]=0, M[4079]=0, M[4080]=0, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2
+PC=0038  stl         2   A=     0  B=     0  SP=  4080
+   store memory[4082] = 0
+   memory window M[4079]=0, M[4080]=0, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64
+PC=0039  ldc         1   A=     0  B=     0  SP=  4080
+PC=0040  shl         0   A=     1  B=     0  SP=  4080
+PC=0041  ldl         3   A=     0  B=     0  SP=  4080
+   load memory[4083]
+   memory window M[4080]=0, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1
+PC=0042  sub         0   A=     2  B=     0  SP=  4080
+PC=0043  brlz        4   A=    -2  B=     0  SP=  4080
+PC=0048  ldl         2   A=    -2  B=     0  SP=  4080
+   load memory[4082]
+   memory window M[4079]=0, M[4080]=0, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64
+PC=0049  brz        20   A=     0  B=    -2  SP=  4080
+PC=0070  ldc         1   A=     0  B=    -2  SP=  4080
+PC=0071  ldl         1   A=     1  B=     0  SP=  4080
+   load memory[4081]
+   memory window M[4078]=0, M[4079]=0, M[4080]=0, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2
+PC=0072  adj         3   A=    59  B=     1  SP=  4080
+PC=0073  return      0   A=    59  B=     1  SP=  4083
+PC=0059  ldl         1   A=     1  B=     1  SP=  4083
+   load memory[4084]
+   memory window M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0060  stl         0   A=     2  B=     1  SP=  4083
+   store memory[4083] = 2
+   memory window M[4080]=0, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1
+PC=0061  stl         1   A=     1  B=     1  SP=  4083
+   store memory[4084] = 1
+   memory window M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0062  ldl         3   A=     1  B=     1  SP=  4083
+   load memory[4086]
+   memory window M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20
+PC=0063  call      -28   A=     1  B=     1  SP=  4083
+PC=0036  adj        -3   A=    64  B=     1  SP=  4083
+PC=0037  stl         1   A=    64  B=     1  SP=  4080
+   store memory[4081] = 64
+   memory window M[4078]=0, M[4079]=0, M[4080]=0, M[4081]=64, M[4082]=0, M[4083]=2, M[4084]=1
+PC=0038  stl         2   A=     1  B=     1  SP=  4080
+   store memory[4082] = 1
+   memory window M[4079]=0, M[4080]=0, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0039  ldc         1   A=     1  B=     1  SP=  4080
+PC=0040  shl         0   A=     1  B=     1  SP=  4080
+PC=0041  ldl         3   A=     2  B=     1  SP=  4080
+   load memory[4083]
+   memory window M[4080]=0, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1
+PC=0042  sub         0   A=     2  B=     2  SP=  4080
+PC=0043  brlz        4   A=     0  B=     2  SP=  4080
+PC=0044  ldl         3   A=     0  B=     2  SP=  4080
+   load memory[4083]
+   memory window M[4080]=0, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1
+PC=0045  ldl         2   A=     2  B=     0  SP=  4080
+   load memory[4082]
+   memory window M[4079]=0, M[4080]=0, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0046  sub         0   A=     1  B=     2  SP=  4080
+PC=0047  stl         2   A=     1  B=     2  SP=  4080
+   store memory[4082] = 1
+   memory window M[4079]=0, M[4080]=0, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0048  ldl         2   A=     2  B=     2  SP=  4080
+   load memory[4082]
+   memory window M[4079]=0, M[4080]=0, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0049  brz        20   A=     1  B=     2  SP=  4080
+PC=0050  ldl         3   A=     1  B=     2  SP=  4080
+   load memory[4083]
+   memory window M[4080]=0, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1
+PC=0051  adc        -1   A=     2  B=     1  SP=  4080
+PC=0052  stl         0   A=     1  B=     1  SP=  4080
+   store memory[4080] = 1
+   memory window M[4077]=0, M[4078]=0, M[4079]=0, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0053  adj        -1   A=     1  B=     1  SP=  4080
+PC=0054  ldl         1   A=     1  B=     1  SP=  4079
+   load memory[4080]
+   memory window M[4077]=0, M[4078]=0, M[4079]=0, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0055  stl         0   A=     1  B=     1  SP=  4079
+   store memory[4079] = 1
+   memory window M[4076]=0, M[4077]=0, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0056  ldl         3   A=     1  B=     1  SP=  4079
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0057  adc        -1   A=     1  B=     1  SP=  4079
+PC=0058  call      -23   A=     0  B=     1  SP=  4079
+PC=0036  adj        -3   A=    59  B=     0  SP=  4079
+PC=0037  stl         1   A=    59  B=     0  SP=  4076
+   store memory[4077] = 59
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0038  stl         2   A=     0  B=     0  SP=  4076
+   store memory[4078] = 0
+   memory window M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0039  ldc         1   A=     0  B=     0  SP=  4076
+PC=0040  shl         0   A=     1  B=     0  SP=  4076
+PC=0041  ldl         3   A=     0  B=     0  SP=  4076
+   load memory[4079]
+   memory window M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0042  sub         0   A=     1  B=     0  SP=  4076
+PC=0043  brlz        4   A=    -1  B=     0  SP=  4076
+PC=0048  ldl         2   A=    -1  B=     0  SP=  4076
+   load memory[4078]
+   memory window M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0049  brz        20   A=     0  B=    -1  SP=  4076
+PC=0070  ldc         1   A=     0  B=    -1  SP=  4076
+PC=0071  ldl         1   A=     1  B=     0  SP=  4076
+   load memory[4077]
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0072  adj         3   A=    59  B=     1  SP=  4076
+PC=0073  return      0   A=    59  B=     1  SP=  4079
+PC=0059  ldl         1   A=     1  B=     1  SP=  4079
+   load memory[4080]
+   memory window M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0060  stl         0   A=     1  B=     1  SP=  4079
+   store memory[4079] = 1
+   memory window M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0061  stl         1   A=     1  B=     1  SP=  4079
+   store memory[4080] = 1
+   memory window M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0062  ldl         3   A=     1  B=     1  SP=  4079
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0063  call      -28   A=     1  B=     1  SP=  4079
+PC=0036  adj        -3   A=    64  B=     1  SP=  4079
+PC=0037  stl         1   A=    64  B=     1  SP=  4076
+   store memory[4077] = 64
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0038  stl         2   A=     1  B=     1  SP=  4076
+   store memory[4078] = 1
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0039  ldc         1   A=     1  B=     1  SP=  4076
+PC=0040  shl         0   A=     1  B=     1  SP=  4076
+PC=0041  ldl         3   A=     2  B=     1  SP=  4076
+   load memory[4079]
+   memory window M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0042  sub         0   A=     1  B=     2  SP=  4076
+PC=0043  brlz        4   A=     1  B=     2  SP=  4076
+PC=0044  ldl         3   A=     1  B=     2  SP=  4076
+   load memory[4079]
+   memory window M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0045  ldl         2   A=     1  B=     1  SP=  4076
+   load memory[4078]
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0046  sub         0   A=     1  B=     1  SP=  4076
+PC=0047  stl         2   A=     0  B=     1  SP=  4076
+   store memory[4078] = 0
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0048  ldl         2   A=     1  B=     1  SP=  4076
+   load memory[4078]
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0049  brz        20   A=     0  B=     1  SP=  4076
+PC=0070  ldc         1   A=     0  B=     1  SP=  4076
+PC=0071  ldl         1   A=     1  B=     0  SP=  4076
+   load memory[4077]
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0072  adj         3   A=    64  B=     1  SP=  4076
+PC=0073  return      0   A=    64  B=     1  SP=  4079
+PC=0064  adj         1   A=     1  B=     1  SP=  4079
+PC=0065  ldl         0   A=     1  B=     1  SP=  4080
+   load memory[4080]
+   memory window M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0066  add         0   A=     1  B=     1  SP=  4080
+PC=0067  ldl         1   A=     2  B=     1  SP=  4080
+   load memory[4081]
+   memory window M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1
+PC=0068  adj         3   A=    64  B=     2  SP=  4080
+PC=0069  return      0   A=    64  B=     2  SP=  4083
+PC=0064  adj         1   A=     2  B=     2  SP=  4083
+PC=0065  ldl         0   A=     2  B=     2  SP=  4084
+   load memory[4084]
+   memory window M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0066  add         0   A=     1  B=     2  SP=  4084
+PC=0067  ldl         1   A=     3  B=     2  SP=  4084
+   load memory[4085]
+   memory window M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1
+PC=0068  adj         3   A=    64  B=     3  SP=  4084
+PC=0069  return      0   A=    64  B=     3  SP=  4087
+PC=0064  adj         1   A=     3  B=     3  SP=  4087
+PC=0065  ldl         0   A=     3  B=     3  SP=  4088
+   load memory[4088]
+   memory window M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=1, M[4091]=4
+PC=0066  add         0   A=     1  B=     3  SP=  4088
+PC=0067  ldl         1   A=     4  B=     3  SP=  4088
+   load memory[4089]
+   memory window M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=1
+PC=0068  adj         3   A=    20  B=     4  SP=  4088
+PC=0069  return      0   A=    20  B=     4  SP=  4091
+PC=0020  adj         1   A=     4  B=     4  SP=  4091
+PC=0021  ldl         3   A=     4  B=     4  SP=  4092
+   load memory[4095]
+   memory window M[4092]=1, M[4093]=8, M[4094]=4, M[4095]=76, M[4096]=0, M[4097]=0, M[4098]=0
+PC=0022  stnl        0   A=    76  B=     4  SP=  4092
+WRITE MEM[76] = 4
+   memory window M[73]=14, M[74]=4, M[75]=1, M[76]=4, M[77]=0, M[78]=0, M[79]=0
+PC=0023  ldl         3   A=    76  B=     4  SP=  4092
+   load memory[4095]
+   memory window M[4092]=1, M[4093]=8, M[4094]=4, M[4095]=76, M[4096]=0, M[4097]=0, M[4098]=0
+PC=0024  adc         1   A=    76  B=    76  SP=  4092
+PC=0025  stl         3   A=    77  B=    76  SP=  4092
+   store memory[4095] = 77
+   memory window M[4092]=1, M[4093]=8, M[4094]=4, M[4095]=77, M[4096]=0, M[4097]=0, M[4098]=0
+PC=0026  ldl         0   A=    76  B=    76  SP=  4092
+   load memory[4092]
+   memory window M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=1, M[4093]=8, M[4094]=4, M[4095]=77
+PC=0027  adc         1   A=     1  B=    76  SP=  4092
+PC=0028  stl         0   A=     2  B=    76  SP=  4092
+   store memory[4092] = 2
+   memory window M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=2, M[4093]=8, M[4094]=4, M[4095]=77
+PC=0029  ldl         0   A=    76  B=    76  SP=  4092
+   load memory[4092]
+   memory window M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=2, M[4093]=8, M[4094]=4, M[4095]=77
+PC=0030  ldl         2   A=     2  B=    76  SP=  4092
+   load memory[4094]
+   memory window M[4091]=4, M[4092]=2, M[4093]=8, M[4094]=4, M[4095]=77, M[4096]=0, M[4097]=0
+PC=0031  sub         0   A=     4  B=     2  SP=  4092
+PC=0032  brlz      -18   A=    -2  B=     2  SP=  4092
+PC=0015  adj        -1   A=    -2  B=     2  SP=  4092
+PC=0016  ldl         3   A=    -2  B=     2  SP=  4091
+   load memory[4094]
+   memory window M[4091]=4, M[4092]=2, M[4093]=8, M[4094]=4, M[4095]=77, M[4096]=0, M[4097]=0
+PC=0017  stl         0   A=     4  B=    -2  SP=  4091
+   store memory[4091] = 4
+   memory window M[4088]=1, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=2, M[4093]=8, M[4094]=4
+PC=0018  ldl         1   A=    -2  B=    -2  SP=  4091
+   load memory[4092]
+   memory window M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=2, M[4093]=8, M[4094]=4, M[4095]=77
+PC=0019  call       16   A=     2  B=    -2  SP=  4091
+PC=0036  adj        -3   A=    20  B=     2  SP=  4091
+PC=0037  stl         1   A=    20  B=     2  SP=  4088
+   store memory[4089] = 20
+   memory window M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=2
+PC=0038  stl         2   A=     2  B=     2  SP=  4088
+   store memory[4090] = 2
+   memory window M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=2, M[4093]=8
+PC=0039  ldc         1   A=     2  B=     2  SP=  4088
+PC=0040  shl         0   A=     1  B=     2  SP=  4088
+PC=0041  ldl         3   A=     4  B=     2  SP=  4088
+   load memory[4091]
+   memory window M[4088]=1, M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=2, M[4093]=8, M[4094]=4
+PC=0042  sub         0   A=     4  B=     4  SP=  4088
+PC=0043  brlz        4   A=     0  B=     4  SP=  4088
+PC=0044  ldl         3   A=     0  B=     4  SP=  4088
+   load memory[4091]
+   memory window M[4088]=1, M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=2, M[4093]=8, M[4094]=4
+PC=0045  ldl         2   A=     4  B=     0  SP=  4088
+   load memory[4090]
+   memory window M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=2, M[4093]=8
+PC=0046  sub         0   A=     2  B=     4  SP=  4088
+PC=0047  stl         2   A=     2  B=     4  SP=  4088
+   store memory[4090] = 2
+   memory window M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=2, M[4093]=8
+PC=0048  ldl         2   A=     4  B=     4  SP=  4088
+   load memory[4090]
+   memory window M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=2, M[4093]=8
+PC=0049  brz        20   A=     2  B=     4  SP=  4088
+PC=0050  ldl         3   A=     2  B=     4  SP=  4088
+   load memory[4091]
+   memory window M[4088]=1, M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=2, M[4093]=8, M[4094]=4
+PC=0051  adc        -1   A=     4  B=     2  SP=  4088
+PC=0052  stl         0   A=     3  B=     2  SP=  4088
+   store memory[4088] = 3
+   memory window M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2, M[4091]=4
+PC=0053  adj        -1   A=     2  B=     2  SP=  4088
+PC=0054  ldl         1   A=     2  B=     2  SP=  4087
+   load memory[4088]
+   memory window M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2, M[4091]=4
+PC=0055  stl         0   A=     3  B=     2  SP=  4087
+   store memory[4087] = 3
+   memory window M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2
+PC=0056  ldl         3   A=     2  B=     2  SP=  4087
+   load memory[4090]
+   memory window M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=2, M[4093]=8
+PC=0057  adc        -1   A=     2  B=     2  SP=  4087
+PC=0058  call      -23   A=     1  B=     2  SP=  4087
+PC=0036  adj        -3   A=    59  B=     1  SP=  4087
+PC=0037  stl         1   A=    59  B=     1  SP=  4084
+   store memory[4085] = 59
+   memory window M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=59, M[4086]=1, M[4087]=3, M[4088]=3
+PC=0038  stl         2   A=     1  B=     1  SP=  4084
+   store memory[4086] = 1
+   memory window M[4083]=2, M[4084]=1, M[4085]=59, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20
+PC=0039  ldc         1   A=     1  B=     1  SP=  4084
+PC=0040  shl         0   A=     1  B=     1  SP=  4084
+PC=0041  ldl         3   A=     2  B=     1  SP=  4084
+   load memory[4087]
+   memory window M[4084]=1, M[4085]=59, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2
+PC=0042  sub         0   A=     3  B=     2  SP=  4084
+PC=0043  brlz        4   A=    -1  B=     2  SP=  4084
+PC=0048  ldl         2   A=    -1  B=     2  SP=  4084
+   load memory[4086]
+   memory window M[4083]=2, M[4084]=1, M[4085]=59, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20
+PC=0049  brz        20   A=     1  B=    -1  SP=  4084
+PC=0050  ldl         3   A=     1  B=    -1  SP=  4084
+   load memory[4087]
+   memory window M[4084]=1, M[4085]=59, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2
+PC=0051  adc        -1   A=     3  B=     1  SP=  4084
+PC=0052  stl         0   A=     2  B=     1  SP=  4084
+   store memory[4084] = 2
+   memory window M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=2, M[4085]=59, M[4086]=1, M[4087]=3
+PC=0053  adj        -1   A=     1  B=     1  SP=  4084
+PC=0054  ldl         1   A=     1  B=     1  SP=  4083
+   load memory[4084]
+   memory window M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=2, M[4085]=59, M[4086]=1, M[4087]=3
+PC=0055  stl         0   A=     2  B=     1  SP=  4083
+   store memory[4083] = 2
+   memory window M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=2, M[4085]=59, M[4086]=1
+PC=0056  ldl         3   A=     1  B=     1  SP=  4083
+   load memory[4086]
+   memory window M[4083]=2, M[4084]=2, M[4085]=59, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20
+PC=0057  adc        -1   A=     1  B=     1  SP=  4083
+PC=0058  call      -23   A=     0  B=     1  SP=  4083
+PC=0036  adj        -3   A=    59  B=     0  SP=  4083
+PC=0037  stl         1   A=    59  B=     0  SP=  4080
+   store memory[4081] = 59
+   memory window M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=59, M[4082]=1, M[4083]=2, M[4084]=2
+PC=0038  stl         2   A=     0  B=     0  SP=  4080
+   store memory[4082] = 0
+   memory window M[4079]=1, M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=59
+PC=0039  ldc         1   A=     0  B=     0  SP=  4080
+PC=0040  shl         0   A=     1  B=     0  SP=  4080
+PC=0041  ldl         3   A=     0  B=     0  SP=  4080
+   load memory[4083]
+   memory window M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=59, M[4086]=1
+PC=0042  sub         0   A=     2  B=     0  SP=  4080
+PC=0043  brlz        4   A=    -2  B=     0  SP=  4080
+PC=0048  ldl         2   A=    -2  B=     0  SP=  4080
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=59
+PC=0049  brz        20   A=     0  B=    -2  SP=  4080
+PC=0070  ldc         1   A=     0  B=    -2  SP=  4080
+PC=0071  ldl         1   A=     1  B=     0  SP=  4080
+   load memory[4081]
+   memory window M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2
+PC=0072  adj         3   A=    59  B=     1  SP=  4080
+PC=0073  return      0   A=    59  B=     1  SP=  4083
+PC=0059  ldl         1   A=     1  B=     1  SP=  4083
+   load memory[4084]
+   memory window M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=59, M[4086]=1, M[4087]=3
+PC=0060  stl         0   A=     2  B=     1  SP=  4083
+   store memory[4083] = 2
+   memory window M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=59, M[4086]=1
+PC=0061  stl         1   A=     1  B=     1  SP=  4083
+   store memory[4084] = 1
+   memory window M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=1, M[4085]=59, M[4086]=1, M[4087]=3
+PC=0062  ldl         3   A=     1  B=     1  SP=  4083
+   load memory[4086]
+   memory window M[4083]=2, M[4084]=1, M[4085]=59, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20
+PC=0063  call      -28   A=     1  B=     1  SP=  4083
+PC=0036  adj        -3   A=    64  B=     1  SP=  4083
+PC=0037  stl         1   A=    64  B=     1  SP=  4080
+   store memory[4081] = 64
+   memory window M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=0, M[4083]=2, M[4084]=1
+PC=0038  stl         2   A=     1  B=     1  SP=  4080
+   store memory[4082] = 1
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=59
+PC=0039  ldc         1   A=     1  B=     1  SP=  4080
+PC=0040  shl         0   A=     1  B=     1  SP=  4080
+PC=0041  ldl         3   A=     2  B=     1  SP=  4080
+   load memory[4083]
+   memory window M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=59, M[4086]=1
+PC=0042  sub         0   A=     2  B=     2  SP=  4080
+PC=0043  brlz        4   A=     0  B=     2  SP=  4080
+PC=0044  ldl         3   A=     0  B=     2  SP=  4080
+   load memory[4083]
+   memory window M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=59, M[4086]=1
+PC=0045  ldl         2   A=     2  B=     0  SP=  4080
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=59
+PC=0046  sub         0   A=     1  B=     2  SP=  4080
+PC=0047  stl         2   A=     1  B=     2  SP=  4080
+   store memory[4082] = 1
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=59
+PC=0048  ldl         2   A=     2  B=     2  SP=  4080
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=59
+PC=0049  brz        20   A=     1  B=     2  SP=  4080
+PC=0050  ldl         3   A=     1  B=     2  SP=  4080
+   load memory[4083]
+   memory window M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=59, M[4086]=1
+PC=0051  adc        -1   A=     2  B=     1  SP=  4080
+PC=0052  stl         0   A=     1  B=     1  SP=  4080
+   store memory[4080] = 1
+   memory window M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0053  adj        -1   A=     1  B=     1  SP=  4080
+PC=0054  ldl         1   A=     1  B=     1  SP=  4079
+   load memory[4080]
+   memory window M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0055  stl         0   A=     1  B=     1  SP=  4079
+   store memory[4079] = 1
+   memory window M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0056  ldl         3   A=     1  B=     1  SP=  4079
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=59
+PC=0057  adc        -1   A=     1  B=     1  SP=  4079
+PC=0058  call      -23   A=     0  B=     1  SP=  4079
+PC=0036  adj        -3   A=    59  B=     0  SP=  4079
+PC=0037  stl         1   A=    59  B=     0  SP=  4076
+   store memory[4077] = 59
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0038  stl         2   A=     0  B=     0  SP=  4076
+   store memory[4078] = 0
+   memory window M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0039  ldc         1   A=     0  B=     0  SP=  4076
+PC=0040  shl         0   A=     1  B=     0  SP=  4076
+PC=0041  ldl         3   A=     0  B=     0  SP=  4076
+   load memory[4079]
+   memory window M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0042  sub         0   A=     1  B=     0  SP=  4076
+PC=0043  brlz        4   A=    -1  B=     0  SP=  4076
+PC=0048  ldl         2   A=    -1  B=     0  SP=  4076
+   load memory[4078]
+   memory window M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0049  brz        20   A=     0  B=    -1  SP=  4076
+PC=0070  ldc         1   A=     0  B=    -1  SP=  4076
+PC=0071  ldl         1   A=     1  B=     0  SP=  4076
+   load memory[4077]
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0072  adj         3   A=    59  B=     1  SP=  4076
+PC=0073  return      0   A=    59  B=     1  SP=  4079
+PC=0059  ldl         1   A=     1  B=     1  SP=  4079
+   load memory[4080]
+   memory window M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0060  stl         0   A=     1  B=     1  SP=  4079
+   store memory[4079] = 1
+   memory window M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0061  stl         1   A=     1  B=     1  SP=  4079
+   store memory[4080] = 1
+   memory window M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0062  ldl         3   A=     1  B=     1  SP=  4079
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=59
+PC=0063  call      -28   A=     1  B=     1  SP=  4079
+PC=0036  adj        -3   A=    64  B=     1  SP=  4079
+PC=0037  stl         1   A=    64  B=     1  SP=  4076
+   store memory[4077] = 64
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0038  stl         2   A=     1  B=     1  SP=  4076
+   store memory[4078] = 1
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0039  ldc         1   A=     1  B=     1  SP=  4076
+PC=0040  shl         0   A=     1  B=     1  SP=  4076
+PC=0041  ldl         3   A=     2  B=     1  SP=  4076
+   load memory[4079]
+   memory window M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0042  sub         0   A=     1  B=     2  SP=  4076
+PC=0043  brlz        4   A=     1  B=     2  SP=  4076
+PC=0044  ldl         3   A=     1  B=     2  SP=  4076
+   load memory[4079]
+   memory window M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0045  ldl         2   A=     1  B=     1  SP=  4076
+   load memory[4078]
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0046  sub         0   A=     1  B=     1  SP=  4076
+PC=0047  stl         2   A=     0  B=     1  SP=  4076
+   store memory[4078] = 0
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0048  ldl         2   A=     1  B=     1  SP=  4076
+   load memory[4078]
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0049  brz        20   A=     0  B=     1  SP=  4076
+PC=0070  ldc         1   A=     0  B=     1  SP=  4076
+PC=0071  ldl         1   A=     1  B=     0  SP=  4076
+   load memory[4077]
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0072  adj         3   A=    64  B=     1  SP=  4076
+PC=0073  return      0   A=    64  B=     1  SP=  4079
+PC=0064  adj         1   A=     1  B=     1  SP=  4079
+PC=0065  ldl         0   A=     1  B=     1  SP=  4080
+   load memory[4080]
+   memory window M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0066  add         0   A=     1  B=     1  SP=  4080
+PC=0067  ldl         1   A=     2  B=     1  SP=  4080
+   load memory[4081]
+   memory window M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1
+PC=0068  adj         3   A=    64  B=     2  SP=  4080
+PC=0069  return      0   A=    64  B=     2  SP=  4083
+PC=0064  adj         1   A=     2  B=     2  SP=  4083
+PC=0065  ldl         0   A=     2  B=     2  SP=  4084
+   load memory[4084]
+   memory window M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=59, M[4086]=1, M[4087]=3
+PC=0066  add         0   A=     1  B=     2  SP=  4084
+PC=0067  ldl         1   A=     3  B=     2  SP=  4084
+   load memory[4085]
+   memory window M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=59, M[4086]=1, M[4087]=3, M[4088]=3
+PC=0068  adj         3   A=    59  B=     3  SP=  4084
+PC=0069  return      0   A=    59  B=     3  SP=  4087
+PC=0059  ldl         1   A=     3  B=     3  SP=  4087
+   load memory[4088]
+   memory window M[4085]=59, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2, M[4091]=4
+PC=0060  stl         0   A=     3  B=     3  SP=  4087
+   store memory[4087] = 3
+   memory window M[4084]=1, M[4085]=59, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2
+PC=0061  stl         1   A=     3  B=     3  SP=  4087
+   store memory[4088] = 3
+   memory window M[4085]=59, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2, M[4091]=4
+PC=0062  ldl         3   A=     3  B=     3  SP=  4087
+   load memory[4090]
+   memory window M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=2, M[4093]=8
+PC=0063  call      -28   A=     2  B=     3  SP=  4087
+PC=0036  adj        -3   A=    64  B=     2  SP=  4087
+PC=0037  stl         1   A=    64  B=     2  SP=  4084
+   store memory[4085] = 64
+   memory window M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=3
+PC=0038  stl         2   A=     2  B=     2  SP=  4084
+   store memory[4086] = 2
+   memory window M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=2, M[4087]=3, M[4088]=3, M[4089]=20
+PC=0039  ldc         1   A=     2  B=     2  SP=  4084
+PC=0040  shl         0   A=     1  B=     2  SP=  4084
+PC=0041  ldl         3   A=     4  B=     2  SP=  4084
+   load memory[4087]
+   memory window M[4084]=1, M[4085]=64, M[4086]=2, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2
+PC=0042  sub         0   A=     3  B=     4  SP=  4084
+PC=0043  brlz        4   A=     1  B=     4  SP=  4084
+PC=0044  ldl         3   A=     1  B=     4  SP=  4084
+   load memory[4087]
+   memory window M[4084]=1, M[4085]=64, M[4086]=2, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2
+PC=0045  ldl         2   A=     3  B=     1  SP=  4084
+   load memory[4086]
+   memory window M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=2, M[4087]=3, M[4088]=3, M[4089]=20
+PC=0046  sub         0   A=     2  B=     3  SP=  4084
+PC=0047  stl         2   A=     1  B=     3  SP=  4084
+   store memory[4086] = 1
+   memory window M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20
+PC=0048  ldl         2   A=     3  B=     3  SP=  4084
+   load memory[4086]
+   memory window M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20
+PC=0049  brz        20   A=     1  B=     3  SP=  4084
+PC=0050  ldl         3   A=     1  B=     3  SP=  4084
+   load memory[4087]
+   memory window M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2
+PC=0051  adc        -1   A=     3  B=     1  SP=  4084
+PC=0052  stl         0   A=     2  B=     1  SP=  4084
+   store memory[4084] = 2
+   memory window M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0053  adj        -1   A=     1  B=     1  SP=  4084
+PC=0054  ldl         1   A=     1  B=     1  SP=  4083
+   load memory[4084]
+   memory window M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0055  stl         0   A=     2  B=     1  SP=  4083
+   store memory[4083] = 2
+   memory window M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1
+PC=0056  ldl         3   A=     1  B=     1  SP=  4083
+   load memory[4086]
+   memory window M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20
+PC=0057  adc        -1   A=     1  B=     1  SP=  4083
+PC=0058  call      -23   A=     0  B=     1  SP=  4083
+PC=0036  adj        -3   A=    59  B=     0  SP=  4083
+PC=0037  stl         1   A=    59  B=     0  SP=  4080
+   store memory[4081] = 59
+   memory window M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=59, M[4082]=1, M[4083]=2, M[4084]=2
+PC=0038  stl         2   A=     0  B=     0  SP=  4080
+   store memory[4082] = 0
+   memory window M[4079]=1, M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64
+PC=0039  ldc         1   A=     0  B=     0  SP=  4080
+PC=0040  shl         0   A=     1  B=     0  SP=  4080
+PC=0041  ldl         3   A=     0  B=     0  SP=  4080
+   load memory[4083]
+   memory window M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1
+PC=0042  sub         0   A=     2  B=     0  SP=  4080
+PC=0043  brlz        4   A=    -2  B=     0  SP=  4080
+PC=0048  ldl         2   A=    -2  B=     0  SP=  4080
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64
+PC=0049  brz        20   A=     0  B=    -2  SP=  4080
+PC=0070  ldc         1   A=     0  B=    -2  SP=  4080
+PC=0071  ldl         1   A=     1  B=     0  SP=  4080
+   load memory[4081]
+   memory window M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2
+PC=0072  adj         3   A=    59  B=     1  SP=  4080
+PC=0073  return      0   A=    59  B=     1  SP=  4083
+PC=0059  ldl         1   A=     1  B=     1  SP=  4083
+   load memory[4084]
+   memory window M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0060  stl         0   A=     2  B=     1  SP=  4083
+   store memory[4083] = 2
+   memory window M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1
+PC=0061  stl         1   A=     1  B=     1  SP=  4083
+   store memory[4084] = 1
+   memory window M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0062  ldl         3   A=     1  B=     1  SP=  4083
+   load memory[4086]
+   memory window M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20
+PC=0063  call      -28   A=     1  B=     1  SP=  4083
+PC=0036  adj        -3   A=    64  B=     1  SP=  4083
+PC=0037  stl         1   A=    64  B=     1  SP=  4080
+   store memory[4081] = 64
+   memory window M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=0, M[4083]=2, M[4084]=1
+PC=0038  stl         2   A=     1  B=     1  SP=  4080
+   store memory[4082] = 1
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0039  ldc         1   A=     1  B=     1  SP=  4080
+PC=0040  shl         0   A=     1  B=     1  SP=  4080
+PC=0041  ldl         3   A=     2  B=     1  SP=  4080
+   load memory[4083]
+   memory window M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1
+PC=0042  sub         0   A=     2  B=     2  SP=  4080
+PC=0043  brlz        4   A=     0  B=     2  SP=  4080
+PC=0044  ldl         3   A=     0  B=     2  SP=  4080
+   load memory[4083]
+   memory window M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1
+PC=0045  ldl         2   A=     2  B=     0  SP=  4080
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0046  sub         0   A=     1  B=     2  SP=  4080
+PC=0047  stl         2   A=     1  B=     2  SP=  4080
+   store memory[4082] = 1
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0048  ldl         2   A=     2  B=     2  SP=  4080
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0049  brz        20   A=     1  B=     2  SP=  4080
+PC=0050  ldl         3   A=     1  B=     2  SP=  4080
+   load memory[4083]
+   memory window M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1
+PC=0051  adc        -1   A=     2  B=     1  SP=  4080
+PC=0052  stl         0   A=     1  B=     1  SP=  4080
+   store memory[4080] = 1
+   memory window M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0053  adj        -1   A=     1  B=     1  SP=  4080
+PC=0054  ldl         1   A=     1  B=     1  SP=  4079
+   load memory[4080]
+   memory window M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0055  stl         0   A=     1  B=     1  SP=  4079
+   store memory[4079] = 1
+   memory window M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0056  ldl         3   A=     1  B=     1  SP=  4079
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0057  adc        -1   A=     1  B=     1  SP=  4079
+PC=0058  call      -23   A=     0  B=     1  SP=  4079
+PC=0036  adj        -3   A=    59  B=     0  SP=  4079
+PC=0037  stl         1   A=    59  B=     0  SP=  4076
+   store memory[4077] = 59
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0038  stl         2   A=     0  B=     0  SP=  4076
+   store memory[4078] = 0
+   memory window M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0039  ldc         1   A=     0  B=     0  SP=  4076
+PC=0040  shl         0   A=     1  B=     0  SP=  4076
+PC=0041  ldl         3   A=     0  B=     0  SP=  4076
+   load memory[4079]
+   memory window M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0042  sub         0   A=     1  B=     0  SP=  4076
+PC=0043  brlz        4   A=    -1  B=     0  SP=  4076
+PC=0048  ldl         2   A=    -1  B=     0  SP=  4076
+   load memory[4078]
+   memory window M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0049  brz        20   A=     0  B=    -1  SP=  4076
+PC=0070  ldc         1   A=     0  B=    -1  SP=  4076
+PC=0071  ldl         1   A=     1  B=     0  SP=  4076
+   load memory[4077]
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0072  adj         3   A=    59  B=     1  SP=  4076
+PC=0073  return      0   A=    59  B=     1  SP=  4079
+PC=0059  ldl         1   A=     1  B=     1  SP=  4079
+   load memory[4080]
+   memory window M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0060  stl         0   A=     1  B=     1  SP=  4079
+   store memory[4079] = 1
+   memory window M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0061  stl         1   A=     1  B=     1  SP=  4079
+   store memory[4080] = 1
+   memory window M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0062  ldl         3   A=     1  B=     1  SP=  4079
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0063  call      -28   A=     1  B=     1  SP=  4079
+PC=0036  adj        -3   A=    64  B=     1  SP=  4079
+PC=0037  stl         1   A=    64  B=     1  SP=  4076
+   store memory[4077] = 64
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0038  stl         2   A=     1  B=     1  SP=  4076
+   store memory[4078] = 1
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0039  ldc         1   A=     1  B=     1  SP=  4076
+PC=0040  shl         0   A=     1  B=     1  SP=  4076
+PC=0041  ldl         3   A=     2  B=     1  SP=  4076
+   load memory[4079]
+   memory window M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0042  sub         0   A=     1  B=     2  SP=  4076
+PC=0043  brlz        4   A=     1  B=     2  SP=  4076
+PC=0044  ldl         3   A=     1  B=     2  SP=  4076
+   load memory[4079]
+   memory window M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0045  ldl         2   A=     1  B=     1  SP=  4076
+   load memory[4078]
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0046  sub         0   A=     1  B=     1  SP=  4076
+PC=0047  stl         2   A=     0  B=     1  SP=  4076
+   store memory[4078] = 0
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0048  ldl         2   A=     1  B=     1  SP=  4076
+   load memory[4078]
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0049  brz        20   A=     0  B=     1  SP=  4076
+PC=0070  ldc         1   A=     0  B=     1  SP=  4076
+PC=0071  ldl         1   A=     1  B=     0  SP=  4076
+   load memory[4077]
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0072  adj         3   A=    64  B=     1  SP=  4076
+PC=0073  return      0   A=    64  B=     1  SP=  4079
+PC=0064  adj         1   A=     1  B=     1  SP=  4079
+PC=0065  ldl         0   A=     1  B=     1  SP=  4080
+   load memory[4080]
+   memory window M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0066  add         0   A=     1  B=     1  SP=  4080
+PC=0067  ldl         1   A=     2  B=     1  SP=  4080
+   load memory[4081]
+   memory window M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1
+PC=0068  adj         3   A=    64  B=     2  SP=  4080
+PC=0069  return      0   A=    64  B=     2  SP=  4083
+PC=0064  adj         1   A=     2  B=     2  SP=  4083
+PC=0065  ldl         0   A=     2  B=     2  SP=  4084
+   load memory[4084]
+   memory window M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0066  add         0   A=     1  B=     2  SP=  4084
+PC=0067  ldl         1   A=     3  B=     2  SP=  4084
+   load memory[4085]
+   memory window M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=3
+PC=0068  adj         3   A=    64  B=     3  SP=  4084
+PC=0069  return      0   A=    64  B=     3  SP=  4087
+PC=0064  adj         1   A=     3  B=     3  SP=  4087
+PC=0065  ldl         0   A=     3  B=     3  SP=  4088
+   load memory[4088]
+   memory window M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2, M[4091]=4
+PC=0066  add         0   A=     3  B=     3  SP=  4088
+PC=0067  ldl         1   A=     6  B=     3  SP=  4088
+   load memory[4089]
+   memory window M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=2
+PC=0068  adj         3   A=    20  B=     6  SP=  4088
+PC=0069  return      0   A=    20  B=     6  SP=  4091
+PC=0020  adj         1   A=     6  B=     6  SP=  4091
+PC=0021  ldl         3   A=     6  B=     6  SP=  4092
+   load memory[4095]
+   memory window M[4092]=2, M[4093]=8, M[4094]=4, M[4095]=77, M[4096]=0, M[4097]=0, M[4098]=0
+PC=0022  stnl        0   A=    77  B=     6  SP=  4092
+WRITE MEM[77] = 6
+   memory window M[74]=4, M[75]=1, M[76]=4, M[77]=6, M[78]=0, M[79]=0, M[80]=0
+PC=0023  ldl         3   A=    77  B=     6  SP=  4092
+   load memory[4095]
+   memory window M[4092]=2, M[4093]=8, M[4094]=4, M[4095]=77, M[4096]=0, M[4097]=0, M[4098]=0
+PC=0024  adc         1   A=    77  B=    77  SP=  4092
+PC=0025  stl         3   A=    78  B=    77  SP=  4092
+   store memory[4095] = 78
+   memory window M[4092]=2, M[4093]=8, M[4094]=4, M[4095]=78, M[4096]=0, M[4097]=0, M[4098]=0
+PC=0026  ldl         0   A=    77  B=    77  SP=  4092
+   load memory[4092]
+   memory window M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=2, M[4093]=8, M[4094]=4, M[4095]=78
+PC=0027  adc         1   A=     2  B=    77  SP=  4092
+PC=0028  stl         0   A=     3  B=    77  SP=  4092
+   store memory[4092] = 3
+   memory window M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=3, M[4093]=8, M[4094]=4, M[4095]=78
+PC=0029  ldl         0   A=    77  B=    77  SP=  4092
+   load memory[4092]
+   memory window M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=3, M[4093]=8, M[4094]=4, M[4095]=78
+PC=0030  ldl         2   A=     3  B=    77  SP=  4092
+   load memory[4094]
+   memory window M[4091]=4, M[4092]=3, M[4093]=8, M[4094]=4, M[4095]=78, M[4096]=0, M[4097]=0
+PC=0031  sub         0   A=     4  B=     3  SP=  4092
+PC=0032  brlz      -18   A=    -1  B=     3  SP=  4092
+PC=0015  adj        -1   A=    -1  B=     3  SP=  4092
+PC=0016  ldl         3   A=    -1  B=     3  SP=  4091
+   load memory[4094]
+   memory window M[4091]=4, M[4092]=3, M[4093]=8, M[4094]=4, M[4095]=78, M[4096]=0, M[4097]=0
+PC=0017  stl         0   A=     4  B=    -1  SP=  4091
+   store memory[4091] = 4
+   memory window M[4088]=3, M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=3, M[4093]=8, M[4094]=4
+PC=0018  ldl         1   A=    -1  B=    -1  SP=  4091
+   load memory[4092]
+   memory window M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=3, M[4093]=8, M[4094]=4, M[4095]=78
+PC=0019  call       16   A=     3  B=    -1  SP=  4091
+PC=0036  adj        -3   A=    20  B=     3  SP=  4091
+PC=0037  stl         1   A=    20  B=     3  SP=  4088
+   store memory[4089] = 20
+   memory window M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=2, M[4091]=4, M[4092]=3
+PC=0038  stl         2   A=     3  B=     3  SP=  4088
+   store memory[4090] = 3
+   memory window M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=3, M[4091]=4, M[4092]=3, M[4093]=8
+PC=0039  ldc         1   A=     3  B=     3  SP=  4088
+PC=0040  shl         0   A=     1  B=     3  SP=  4088
+PC=0041  ldl         3   A=     6  B=     3  SP=  4088
+   load memory[4091]
+   memory window M[4088]=3, M[4089]=20, M[4090]=3, M[4091]=4, M[4092]=3, M[4093]=8, M[4094]=4
+PC=0042  sub         0   A=     4  B=     6  SP=  4088
+PC=0043  brlz        4   A=     2  B=     6  SP=  4088
+PC=0044  ldl         3   A=     2  B=     6  SP=  4088
+   load memory[4091]
+   memory window M[4088]=3, M[4089]=20, M[4090]=3, M[4091]=4, M[4092]=3, M[4093]=8, M[4094]=4
+PC=0045  ldl         2   A=     4  B=     2  SP=  4088
+   load memory[4090]
+   memory window M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=3, M[4091]=4, M[4092]=3, M[4093]=8
+PC=0046  sub         0   A=     3  B=     4  SP=  4088
+PC=0047  stl         2   A=     1  B=     4  SP=  4088
+   store memory[4090] = 1
+   memory window M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=3, M[4093]=8
+PC=0048  ldl         2   A=     4  B=     4  SP=  4088
+   load memory[4090]
+   memory window M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=3, M[4093]=8
+PC=0049  brz        20   A=     1  B=     4  SP=  4088
+PC=0050  ldl         3   A=     1  B=     4  SP=  4088
+   load memory[4091]
+   memory window M[4088]=3, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=3, M[4093]=8, M[4094]=4
+PC=0051  adc        -1   A=     4  B=     1  SP=  4088
+PC=0052  stl         0   A=     3  B=     1  SP=  4088
+   store memory[4088] = 3
+   memory window M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=1, M[4091]=4
+PC=0053  adj        -1   A=     1  B=     1  SP=  4088
+PC=0054  ldl         1   A=     1  B=     1  SP=  4087
+   load memory[4088]
+   memory window M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=1, M[4091]=4
+PC=0055  stl         0   A=     3  B=     1  SP=  4087
+   store memory[4087] = 3
+   memory window M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=1
+PC=0056  ldl         3   A=     1  B=     1  SP=  4087
+   load memory[4090]
+   memory window M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=3, M[4093]=8
+PC=0057  adc        -1   A=     1  B=     1  SP=  4087
+PC=0058  call      -23   A=     0  B=     1  SP=  4087
+PC=0036  adj        -3   A=    59  B=     0  SP=  4087
+PC=0037  stl         1   A=    59  B=     0  SP=  4084
+   store memory[4085] = 59
+   memory window M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=59, M[4086]=1, M[4087]=3, M[4088]=3
+PC=0038  stl         2   A=     0  B=     0  SP=  4084
+   store memory[4086] = 0
+   memory window M[4083]=2, M[4084]=1, M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=3, M[4089]=20
+PC=0039  ldc         1   A=     0  B=     0  SP=  4084
+PC=0040  shl         0   A=     1  B=     0  SP=  4084
+PC=0041  ldl         3   A=     0  B=     0  SP=  4084
+   load memory[4087]
+   memory window M[4084]=1, M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=1
+PC=0042  sub         0   A=     3  B=     0  SP=  4084
+PC=0043  brlz        4   A=    -3  B=     0  SP=  4084
+PC=0048  ldl         2   A=    -3  B=     0  SP=  4084
+   load memory[4086]
+   memory window M[4083]=2, M[4084]=1, M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=3, M[4089]=20
+PC=0049  brz        20   A=     0  B=    -3  SP=  4084
+PC=0070  ldc         1   A=     0  B=    -3  SP=  4084
+PC=0071  ldl         1   A=     1  B=     0  SP=  4084
+   load memory[4085]
+   memory window M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=3
+PC=0072  adj         3   A=    59  B=     1  SP=  4084
+PC=0073  return      0   A=    59  B=     1  SP=  4087
+PC=0059  ldl         1   A=     1  B=     1  SP=  4087
+   load memory[4088]
+   memory window M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=1, M[4091]=4
+PC=0060  stl         0   A=     3  B=     1  SP=  4087
+   store memory[4087] = 3
+   memory window M[4084]=1, M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=3, M[4089]=20, M[4090]=1
+PC=0061  stl         1   A=     1  B=     1  SP=  4087
+   store memory[4088] = 1
+   memory window M[4085]=59, M[4086]=0, M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=1, M[4091]=4
+PC=0062  ldl         3   A=     1  B=     1  SP=  4087
+   load memory[4090]
+   memory window M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=3, M[4093]=8
+PC=0063  call      -28   A=     1  B=     1  SP=  4087
+PC=0036  adj        -3   A=    64  B=     1  SP=  4087
+PC=0037  stl         1   A=    64  B=     1  SP=  4084
+   store memory[4085] = 64
+   memory window M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=0, M[4087]=3, M[4088]=1
+PC=0038  stl         2   A=     1  B=     1  SP=  4084
+   store memory[4086] = 1
+   memory window M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20
+PC=0039  ldc         1   A=     1  B=     1  SP=  4084
+PC=0040  shl         0   A=     1  B=     1  SP=  4084
+PC=0041  ldl         3   A=     2  B=     1  SP=  4084
+   load memory[4087]
+   memory window M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=1
+PC=0042  sub         0   A=     3  B=     2  SP=  4084
+PC=0043  brlz        4   A=    -1  B=     2  SP=  4084
+PC=0048  ldl         2   A=    -1  B=     2  SP=  4084
+   load memory[4086]
+   memory window M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20
+PC=0049  brz        20   A=     1  B=    -1  SP=  4084
+PC=0050  ldl         3   A=     1  B=    -1  SP=  4084
+   load memory[4087]
+   memory window M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=1
+PC=0051  adc        -1   A=     3  B=     1  SP=  4084
+PC=0052  stl         0   A=     2  B=     1  SP=  4084
+   store memory[4084] = 2
+   memory window M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0053  adj        -1   A=     1  B=     1  SP=  4084
+PC=0054  ldl         1   A=     1  B=     1  SP=  4083
+   load memory[4084]
+   memory window M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0055  stl         0   A=     2  B=     1  SP=  4083
+   store memory[4083] = 2
+   memory window M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1
+PC=0056  ldl         3   A=     1  B=     1  SP=  4083
+   load memory[4086]
+   memory window M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20
+PC=0057  adc        -1   A=     1  B=     1  SP=  4083
+PC=0058  call      -23   A=     0  B=     1  SP=  4083
+PC=0036  adj        -3   A=    59  B=     0  SP=  4083
+PC=0037  stl         1   A=    59  B=     0  SP=  4080
+   store memory[4081] = 59
+   memory window M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=59, M[4082]=1, M[4083]=2, M[4084]=2
+PC=0038  stl         2   A=     0  B=     0  SP=  4080
+   store memory[4082] = 0
+   memory window M[4079]=1, M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64
+PC=0039  ldc         1   A=     0  B=     0  SP=  4080
+PC=0040  shl         0   A=     1  B=     0  SP=  4080
+PC=0041  ldl         3   A=     0  B=     0  SP=  4080
+   load memory[4083]
+   memory window M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1
+PC=0042  sub         0   A=     2  B=     0  SP=  4080
+PC=0043  brlz        4   A=    -2  B=     0  SP=  4080
+PC=0048  ldl         2   A=    -2  B=     0  SP=  4080
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64
+PC=0049  brz        20   A=     0  B=    -2  SP=  4080
+PC=0070  ldc         1   A=     0  B=    -2  SP=  4080
+PC=0071  ldl         1   A=     1  B=     0  SP=  4080
+   load memory[4081]
+   memory window M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2
+PC=0072  adj         3   A=    59  B=     1  SP=  4080
+PC=0073  return      0   A=    59  B=     1  SP=  4083
+PC=0059  ldl         1   A=     1  B=     1  SP=  4083
+   load memory[4084]
+   memory window M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0060  stl         0   A=     2  B=     1  SP=  4083
+   store memory[4083] = 2
+   memory window M[4080]=1, M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=2, M[4085]=64, M[4086]=1
+PC=0061  stl         1   A=     1  B=     1  SP=  4083
+   store memory[4084] = 1
+   memory window M[4081]=59, M[4082]=0, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0062  ldl         3   A=     1  B=     1  SP=  4083
+   load memory[4086]
+   memory window M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20
+PC=0063  call      -28   A=     1  B=     1  SP=  4083
+PC=0036  adj        -3   A=    64  B=     1  SP=  4083
+PC=0037  stl         1   A=    64  B=     1  SP=  4080
+   store memory[4081] = 64
+   memory window M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=0, M[4083]=2, M[4084]=1
+PC=0038  stl         2   A=     1  B=     1  SP=  4080
+   store memory[4082] = 1
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0039  ldc         1   A=     1  B=     1  SP=  4080
+PC=0040  shl         0   A=     1  B=     1  SP=  4080
+PC=0041  ldl         3   A=     2  B=     1  SP=  4080
+   load memory[4083]
+   memory window M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1
+PC=0042  sub         0   A=     2  B=     2  SP=  4080
+PC=0043  brlz        4   A=     0  B=     2  SP=  4080
+PC=0044  ldl         3   A=     0  B=     2  SP=  4080
+   load memory[4083]
+   memory window M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1
+PC=0045  ldl         2   A=     2  B=     0  SP=  4080
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0046  sub         0   A=     1  B=     2  SP=  4080
+PC=0047  stl         2   A=     1  B=     2  SP=  4080
+   store memory[4082] = 1
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0048  ldl         2   A=     2  B=     2  SP=  4080
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0049  brz        20   A=     1  B=     2  SP=  4080
+PC=0050  ldl         3   A=     1  B=     2  SP=  4080
+   load memory[4083]
+   memory window M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1
+PC=0051  adc        -1   A=     2  B=     1  SP=  4080
+PC=0052  stl         0   A=     1  B=     1  SP=  4080
+   store memory[4080] = 1
+   memory window M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0053  adj        -1   A=     1  B=     1  SP=  4080
+PC=0054  ldl         1   A=     1  B=     1  SP=  4079
+   load memory[4080]
+   memory window M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0055  stl         0   A=     1  B=     1  SP=  4079
+   store memory[4079] = 1
+   memory window M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0056  ldl         3   A=     1  B=     1  SP=  4079
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0057  adc        -1   A=     1  B=     1  SP=  4079
+PC=0058  call      -23   A=     0  B=     1  SP=  4079
+PC=0036  adj        -3   A=    59  B=     0  SP=  4079
+PC=0037  stl         1   A=    59  B=     0  SP=  4076
+   store memory[4077] = 59
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0038  stl         2   A=     0  B=     0  SP=  4076
+   store memory[4078] = 0
+   memory window M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0039  ldc         1   A=     0  B=     0  SP=  4076
+PC=0040  shl         0   A=     1  B=     0  SP=  4076
+PC=0041  ldl         3   A=     0  B=     0  SP=  4076
+   load memory[4079]
+   memory window M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0042  sub         0   A=     1  B=     0  SP=  4076
+PC=0043  brlz        4   A=    -1  B=     0  SP=  4076
+PC=0048  ldl         2   A=    -1  B=     0  SP=  4076
+   load memory[4078]
+   memory window M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0049  brz        20   A=     0  B=    -1  SP=  4076
+PC=0070  ldc         1   A=     0  B=    -1  SP=  4076
+PC=0071  ldl         1   A=     1  B=     0  SP=  4076
+   load memory[4077]
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0072  adj         3   A=    59  B=     1  SP=  4076
+PC=0073  return      0   A=    59  B=     1  SP=  4079
+PC=0059  ldl         1   A=     1  B=     1  SP=  4079
+   load memory[4080]
+   memory window M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0060  stl         0   A=     1  B=     1  SP=  4079
+   store memory[4079] = 1
+   memory window M[4076]=0, M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0061  stl         1   A=     1  B=     1  SP=  4079
+   store memory[4080] = 1
+   memory window M[4077]=59, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0062  ldl         3   A=     1  B=     1  SP=  4079
+   load memory[4082]
+   memory window M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64
+PC=0063  call      -28   A=     1  B=     1  SP=  4079
+PC=0036  adj        -3   A=    64  B=     1  SP=  4079
+PC=0037  stl         1   A=    64  B=     1  SP=  4076
+   store memory[4077] = 64
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0038  stl         2   A=     1  B=     1  SP=  4076
+   store memory[4078] = 1
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0039  ldc         1   A=     1  B=     1  SP=  4076
+PC=0040  shl         0   A=     1  B=     1  SP=  4076
+PC=0041  ldl         3   A=     2  B=     1  SP=  4076
+   load memory[4079]
+   memory window M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0042  sub         0   A=     1  B=     2  SP=  4076
+PC=0043  brlz        4   A=     1  B=     2  SP=  4076
+PC=0044  ldl         3   A=     1  B=     2  SP=  4076
+   load memory[4079]
+   memory window M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1
+PC=0045  ldl         2   A=     1  B=     1  SP=  4076
+   load memory[4078]
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=1, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0046  sub         0   A=     1  B=     1  SP=  4076
+PC=0047  stl         2   A=     0  B=     1  SP=  4076
+   store memory[4078] = 0
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0048  ldl         2   A=     1  B=     1  SP=  4076
+   load memory[4078]
+   memory window M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64
+PC=0049  brz        20   A=     0  B=     1  SP=  4076
+PC=0070  ldc         1   A=     0  B=     1  SP=  4076
+PC=0071  ldl         1   A=     1  B=     0  SP=  4076
+   load memory[4077]
+   memory window M[4074]=0, M[4075]=0, M[4076]=0, M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1
+PC=0072  adj         3   A=    64  B=     1  SP=  4076
+PC=0073  return      0   A=    64  B=     1  SP=  4079
+PC=0064  adj         1   A=     1  B=     1  SP=  4079
+PC=0065  ldl         0   A=     1  B=     1  SP=  4080
+   load memory[4080]
+   memory window M[4077]=64, M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2
+PC=0066  add         0   A=     1  B=     1  SP=  4080
+PC=0067  ldl         1   A=     2  B=     1  SP=  4080
+   load memory[4081]
+   memory window M[4078]=0, M[4079]=1, M[4080]=1, M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1
+PC=0068  adj         3   A=    64  B=     2  SP=  4080
+PC=0069  return      0   A=    64  B=     2  SP=  4083
+PC=0064  adj         1   A=     2  B=     2  SP=  4083
+PC=0065  ldl         0   A=     2  B=     2  SP=  4084
+   load memory[4084]
+   memory window M[4081]=64, M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3
+PC=0066  add         0   A=     1  B=     2  SP=  4084
+PC=0067  ldl         1   A=     3  B=     2  SP=  4084
+   load memory[4085]
+   memory window M[4082]=1, M[4083]=2, M[4084]=1, M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1
+PC=0068  adj         3   A=    64  B=     3  SP=  4084
+PC=0069  return      0   A=    64  B=     3  SP=  4087
+PC=0064  adj         1   A=     3  B=     3  SP=  4087
+PC=0065  ldl         0   A=     3  B=     3  SP=  4088
+   load memory[4088]
+   memory window M[4085]=64, M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=1, M[4091]=4
+PC=0066  add         0   A=     1  B=     3  SP=  4088
+PC=0067  ldl         1   A=     4  B=     3  SP=  4088
+   load memory[4089]
+   memory window M[4086]=1, M[4087]=3, M[4088]=1, M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=3
+PC=0068  adj         3   A=    20  B=     4  SP=  4088
+PC=0069  return      0   A=    20  B=     4  SP=  4091
+PC=0020  adj         1   A=     4  B=     4  SP=  4091
+PC=0021  ldl         3   A=     4  B=     4  SP=  4092
+   load memory[4095]
+   memory window M[4092]=3, M[4093]=8, M[4094]=4, M[4095]=78, M[4096]=0, M[4097]=0, M[4098]=0
+PC=0022  stnl        0   A=    78  B=     4  SP=  4092
+WRITE MEM[78] = 4
+   memory window M[75]=1, M[76]=4, M[77]=6, M[78]=4, M[79]=0, M[80]=0, M[81]=0
+PC=0023  ldl         3   A=    78  B=     4  SP=  4092
+   load memory[4095]
+   memory window M[4092]=3, M[4093]=8, M[4094]=4, M[4095]=78, M[4096]=0, M[4097]=0, M[4098]=0
+PC=0024  adc         1   A=    78  B=    78  SP=  4092
+PC=0025  stl         3   A=    79  B=    78  SP=  4092
+   store memory[4095] = 79
+   memory window M[4092]=3, M[4093]=8, M[4094]=4, M[4095]=79, M[4096]=0, M[4097]=0, M[4098]=0
+PC=0026  ldl         0   A=    78  B=    78  SP=  4092
+   load memory[4092]
+   memory window M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=3, M[4093]=8, M[4094]=4, M[4095]=79
+PC=0027  adc         1   A=     3  B=    78  SP=  4092
+PC=0028  stl         0   A=     4  B=    78  SP=  4092
+   store memory[4092] = 4
+   memory window M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=4, M[4093]=8, M[4094]=4, M[4095]=79
+PC=0029  ldl         0   A=    78  B=    78  SP=  4092
+   load memory[4092]
+   memory window M[4089]=20, M[4090]=1, M[4091]=4, M[4092]=4, M[4093]=8, M[4094]=4, M[4095]=79
+PC=0030  ldl         2   A=     4  B=    78  SP=  4092
+   load memory[4094]
+   memory window M[4091]=4, M[4092]=4, M[4093]=8, M[4094]=4, M[4095]=79, M[4096]=0, M[4097]=0
+PC=0031  sub         0   A=     4  B=     4  SP=  4092
+PC=0032  brlz      -18   A=     0  B=     4  SP=  4092
+PC=0033  ldl         1   A=     0  B=     4  SP=  4092
+   load memory[4093]
+   memory window M[4090]=1, M[4091]=4, M[4092]=4, M[4093]=8, M[4094]=4, M[4095]=79, M[4096]=0
+PC=0034  adj         3   A=     8  B=     0  SP=  4092
+PC=0035  return      0   A=     8  B=     0  SP=  4095
+PC=0008  adj         1   A=     0  B=     0  SP=  4095
+PC=0009  halt        0   A=     0  B=     0  SP=  4096
+HALT reached

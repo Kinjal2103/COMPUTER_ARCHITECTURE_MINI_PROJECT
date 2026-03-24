@@ -1,0 +1,21 @@
+Error (line 9): Duplicate label
+   -> label:
+Error (line 15): Invalid label name
+   -> 0def:
+Error (line 10): Undefined label
+   -> br nonesuch
+Error (line 11): Invalid operand
+   -> ldc 08ge
+Error (line 12): Missing operand
+   -> ldc
+Error (line 13): Unexpected operand
+   -> add 5
+Error (line 14): Extra text at end of line
+   -> ldc 5, 6
+Error (line 16): Unknown instruction
+   -> fibble
+Error (line 17): Unknown instruction
+   -> 0def
+Warning: No HALT instruction found
+Warning (line 8): Label defined but never used
+Assembly failed with 9 errors.

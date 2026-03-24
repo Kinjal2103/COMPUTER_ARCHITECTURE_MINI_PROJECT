@@ -1,0 +1,10 @@
+Error (line 13): SET must be used with a label
+   -> SET 10
+Error (line 12): Operand out of 24-bit signed range
+   -> ldc 9000000
+Error (line 14): Undefined label
+   -> br nowhere
+Error (line 15): Unexpected operand
+   -> HALT 1
+Warning: No HALT instruction found
+Assembly failed with 4 errors.

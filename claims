@@ -1,0 +1,41 @@
+CS2206 Mini Project Claims
+
+Name: Kinjal Agarwal 
+RollNo: 2401CS95
+Declaration: This submission is my own work.
+
+
+General
+- Submitted files: asm.c and emu.c.
+- Compiles with `gcc -std=c89 -pedantic`.
+- To execute do 
+  - gcc asm.c -o asm
+  - gcc emu.c -o emu
+  - asm testXX.asm 
+  - emu testXX.o
+- Code is readable and has helper functions and comments in test files.
+
+Assembler Claims
+- Two-pass assembler with one routine (`process_file`) and a pass flag.
+- Symbol table works for labels (define, duplicate check, lookup, used check).
+- Advanced listing
+- Errors handled: duplicate/invalid label, undefined label, unknown instruction, missing/extra operand, invalid operand, extra text.
+- Numbers: decimal/hex/octal with sign.
+- Directives: `data` and `SET`.
+- Produces `.o`, `.lst`, and `.log`.
+- Branch/call offsets are handled.
+
+Emulator Claims
+- Loads `.o` and runs SIMPLEX instructions.
+- HALT stops correctly.
+- Catches bad PC, bad opcode, and bad memory access.
+- Prints execution trace and memory window for loads/stores.
+
+Program/Test Claims
+- Error tests: test05.asm, test06.asm
+- SET test: test07.asm
+- Algorithm tests:
+  - test01.asm (sum 1..n)
+  - test02.asm (fibonacci iterative)
+  - test03.asm (gcd via subtraction)
+- Bubble sort: bubblesort.asm
